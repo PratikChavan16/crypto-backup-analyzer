@@ -50,3 +50,7 @@ bench_*/
 
 # Security - avoid committing secrets
 secrets.*
+
+# Ignore runtime backup outputs
+backups/
+V2/crypto_backup_analyzer/backups/
