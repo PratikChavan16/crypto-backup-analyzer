@@ -1,0 +1,52 @@
+# Python cache and build
+__pycache__/
+*.py[cod]
+*$py.class
+.build/
+.dist/
+.eggs/
+*.egg-info/
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Logs / temp
+*.log
+logs/
+tmp/
+.temp/
+
+# Project specific generated data
+V2/crypto_backup_analyzer/results/
+V2/crypto_backup_analyzer/backups/
+V2/crypto_backup_analyzer/experiments/*.generated.json
+V2/crypto_backup_analyzer/**/*.tmp
+
+# Benchmark temp dirs (Windows temp patterns not tracked anyway)
+bench_*/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+*.bak
+
+# Security - avoid committing secrets
+secrets.*

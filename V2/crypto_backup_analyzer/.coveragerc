@@ -1,0 +1,14 @@
+[run]
+omit =
+    tests/*
+    venv/*
+    */__init__.py
+    */debug_*
+    coverage_html/*
+
+[report]
+show_missing = True
+precision = 2
+
+[html]
+directory = coverage_html

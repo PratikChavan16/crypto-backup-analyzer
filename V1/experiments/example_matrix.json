@@ -1,0 +1,7 @@
+[
+  {"algorithm":"aes","key_size":256,"input_size":128},
+  {"algorithm":"aes","key_size":256,"input_size":1024},
+  {"algorithm":"hybrid_rsa","key_size":2048,"input_size":8192},
+  {"algorithm":"rsa","key_size":2048,"input_size":32},
+  {"algorithm":"dh","key_size":0,"input_size":0}
+]

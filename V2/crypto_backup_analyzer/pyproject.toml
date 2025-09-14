@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-backup-analyzer"
+version = "0.2.0"
+description = "Encrypted chunked backup tool with optional deduplication, Argon2/PBKDF2 KDFs, incremental backups, and analysis utilities."
+authors = [{name = "Crypto Backup Team", email = "team@example.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["backup", "encryption", "deduplication", "argon2", "aes-gcm", "chunking", "incremental"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+  "Topic :: Security :: Cryptography",
+  "Topic :: System :: Archiving :: Backup",
+  "Topic :: System :: Recovery Tools",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "cryptography>=42.0.0",
+  "tqdm>=4.60.0"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/example/crypto-backup-analyzer"
+"Bug Reports" = "https://github.com/example/crypto-backup-analyzer/issues"
+"Source" = "https://github.com/example/crypto-backup-analyzer"
+"Documentation" = "https://github.com/example/crypto-backup-analyzer#readme"
+
+[project.optional-dependencies]
+argon2 = ["argon2-cffi>=23.1.0"]
+
+[project.scripts]
+crypto-backup = "cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crypto_backup_analyzer", "crypto_backup_analyzer.*"]

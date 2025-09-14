@@ -1,0 +1,20 @@
+{
+  "backup_id": "neg1",
+  "created": "2025-09-13T19:42:42Z",
+  "header_b64": "eyJiYWNrdXBfaWQiOiAibmVnMSIsICJ2ZXJzaW9uIjogMiwgImRlZHVwIjogZmFsc2V9",
+  "meta_blob": {
+    "meta_ciphertext_b64": "yxjHdd/eYI5k5mPlPXAucnID+qxYB5LuRnRL13qmmDZ95Zw31FNHkAGTjdDRn/QihRH39NGCKpYQ7NKuoVKCJHyB9yIdXqBjffx1idrFiizbnEICtkWd0VZ8lILPafasqp8Z8Z8hLJYif5MlrljZF8lGI2+y9db3njmWOwViJJMVau7XUAx/YEIRN8b5xksNt4tLxE/e2Wj+3irMfGGDXxEUH4dd+qvPigiqURhTD73BUJXkvHZAsC1x4hCb6y/ZJBGO12FbZsn1R3aNTYYLx4qVvJb2W7lG7vHxRkb+MlCmh8XH1vLBTEY9hAthieJGpCDMM/mNaQIi+L46rPHDG1Dvg2V3kMJ4xTQCqdYTOJvsBdvXwEJPri1/nX9K3ARqhmNVXHYO8S+xyi9CS4Ch1y8wEYS+yBz7Xd94lkzVU/hJif2fO4RdWoehj0s5by3aDQlTpaScaKlQ1IGkz34drOoAb3HDfqUfxZzaNHRaJBubehdcpS/viMY/HnwLMjNX//SLOo/98jA6N8iCZtjOUzHuxg6dWj6Hy+dsJ3KdXKsA+2SOfvhm0bMM1lBQFW9JYdLgeBHk6xCihIZS5Psr6Homo7SW19Dr0Gjyv9THdYHM18OqnBcyVkwZEqUpOpoXxhxpm+H353qVYIFQ2B9924vZZuI0n7EWZJpdGvPBZhakcoo5Aw49jw/KK9gUEg6AKxKc84e3xs91OAvMewqSstMLKE2PxEq0O8FHanavciiNBfnabTR6tFHgO787n701V1qAVWAvxU6/Fn8Pxq33od5vRui/RvPwEWOdzKrOxfRcYTaK7AA04SZoBaKc1VD7enF5eC+Qm582SXnyChXLBSsiy7syI+gwFOBX+wGLw8JBa3F2rUJyYyYDkN9Pht5RZHozUtSgMNO8tcOwEd7bOS6BYS3Vw9KgY7Vn7cAo1BLkK2WzLv4PzFrcf7FCHG850w3apqQtERI08KJypT8VjOCX1t4HcLsYxn9H0gjjhvfI4k+UA/UqlEE//N0VjdYNk9sn+Li9uTBy4WhTo1LTlBJ/bvGWcCj+BQ/C1HnhQJ9dJVimtoDgrZrAHxmnTbjFi4GtwnKqEHyDCsJDpCuNk0ddT+dPqTWMjHdNU15fIr4bguAtsR9By6pbAY2fNAjdiDCuSzRgEvUQyv/HAPv/++CIDcrU1Vvhk7B4cB9hJ4ksfNouh8hT9xpuOKGhim/SEgS7icfFStD7tPtiA4Yc5LlGBWW3+Ni1",
+    "meta_nonce_b64": "Zvky2VDpoOuiIww0",
+    "meta_version": 2
+  },
+  "wrapped_master_public": {
+    "method": "passphrase",
+    "kdf_meta": {
+      "method": "pbkdf2",
+      "iterations": 200000
+    },
+    "salt_b64": "SF1eMz7lHMxTEaczWUvvIA==",
+    "nonce_b64": "juycOXP3wIhyIp+l",
+    "wrapped_key_b64": "4lqMmgrXeZvLxT7wNsz2tRedURtlL6Z8/vR+pb54pz0Q8k1Eh0lAdhzfCToyWKZV"
+  }
+}

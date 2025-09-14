@@ -1,0 +1,74 @@
+[
+  {
+    "name": "small_10kb_chunk_4k",
+    "file_size": 10240,
+    "chunk_size": 4096,
+    "workers": 1,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "medium_100kb_chunk_64k",
+    "file_size": 102400,
+    "chunk_size": 65536,
+    "workers": 2,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "large_1mb_chunk_64k",
+    "file_size": 1048576,
+    "chunk_size": 65536,
+    "workers": 4,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "large_1mb_chunk_64k_dedup",
+    "file_size": 1048576,
+    "chunk_size": 65536,
+    "workers": 4,
+    "dedup": true,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "small_10kb_chunk_1k",
+    "file_size": 10240,
+    "chunk_size": 1024,
+    "workers": 1,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "medium_100kb_chunk_16k",
+    "file_size": 102400,
+    "chunk_size": 16384,
+    "workers": 2,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "large_1mb_chunk_16k",
+    "file_size": 1048576,
+    "chunk_size": 16384,
+    "workers": 2,
+    "dedup": false,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  },
+  {
+    "name": "large_1mb_chunk_16k_dedup",
+    "file_size": 1048576,
+    "chunk_size": 16384,
+    "workers": 2,
+    "dedup": true,
+    "passphrase": "bench",
+    "passphrase_kdf": "pbkdf2"
+  }
+]
